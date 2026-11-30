@@ -73,12 +73,13 @@ file.
 
 | Finder           | Mechanism                                                                | Load   | Resident memory | `getTimezone` | `getTimezones` |
 | ---------------- | ------------------------------------------------------------------------ | -----: | --------------: | ------------: | -------------: |
-| `DefaultFinder`  | expands `lite.tzb` into int32 polygons at load; FUZZY preindex fast path | ~16 ms |          ~48 MB |       ~205 ns |        ~455 ns |
-| `EmbeddedFinder` | queries the `lite.tzb` bytes in place, no geometry expansion             |  ~2 ms |          ~10 MB |       ~570 ns |        ~2.5 µs |
+| `DefaultFinder`  | expands `lite.tzb` into int32 polygons at load; FUZZY preindex fast path | ~15 ms |          ~40 MB |       ~100 ns |        ~340 ns |
+| `EmbeddedFinder` | queries the `lite.tzb` bytes in place, no geometry expansion             |  ~3 ms |           ~8 MB |       ~190 ns |        ~440 ns |
 
-Query latencies are per-call means over the world-cities dataset in sequential
-order (Apple M3 Max, `2026c`); see [Performance](#performance) for the
-benchmark-harness numbers.
+Query latencies are per-call means over the world-cities dataset (~154k
+points) in sequential order; resident memory is the process footprint added
+by building the finder (Apple M3 Max, `2026f`). See
+[Performance](#performance) for the benchmark-harness numbers.
 
 - `getTimezone` is fuzzy-first: a preindex tile resolves most queries with no
   point-in-polygon work.
@@ -86,15 +87,53 @@ benchmark-harness numbers.
   when a point can belong to more than one timezone. Results are sorted
   lexicographically, and a point exactly on a shared border belongs to every
   touching timezone.
-- Both finders accept caller-owned bytes through `init(tzb:)`, so tzf-dist's
-  full-precision `full.tzb` (~14 MB, not bundled) can be loaded the same way:
+- Both finders accept caller-owned bytes through `init(tzb:)`, which is how
+  the full-precision dataset is loaded (see below). `.tzm` memory images are
+  Go-only and are rejected with `TZFError.unsupportedProfile`.
 
-```swift
-let full = try DefaultFinder(tzb: try Data(contentsOf: URL(fileURLWithPath: "full.tzb")))
+### Full precision
+
+The package bundles only `lite.tzb`. The full-precision `full.tzb` (~15 MB, no
+simplification error) is published as an asset on every [tzf-dist release].
+Download it from the latest release; replace `v0.0.2026-f` below with the
+latest tag:
+
+```bash
+curl -LO https://github.com/ringsaturn/tzf-dist/releases/download/v0.0.2026-f/full.tzb
 ```
 
-`.tzm` memory images are Go-only and are rejected with
-`TZFError.unsupportedProfile`.
+The latest tzf-dist release carries the same timezone data version as the
+latest tzf-swift release, so `dataVersion()` on both finders agrees. If you pin
+an older tzf-swift, download the tzf-dist release whose tag matches its
+`dataVersion()` (for example `2026f` → `v0.0.2026-f`, or its newest
+`-fixN` re-release if one exists).
+
+Load it with `EmbeddedFinder` over memory-mapped bytes. The finder queries the
+file in place, so the process only pays for the pages it touches:
+
+```swift
+import Foundation
+import tzf
+
+let data = try Data(
+  contentsOf: URL(fileURLWithPath: "/path/to/full.tzb"),
+  options: .alwaysMapped
+)
+let finder = try EmbeddedFinder(tzb: data)
+print(try finder.getTimezone(lng: 116.3833, lat: 39.9167))  // Asia/Shanghai
+print(finder.dataVersion())  // 2026f
+```
+
+`DefaultFinder(tzb:)` accepts the same file and has the lowest latency, but it
+expands every polygon into memory:
+
+| Dataset + finder                     |   Load | Resident memory | `getTimezone` | `getTimezones` |
+| ------------------------------------ | -----: | --------------: | ------------: | -------------: |
+| `full.tzb` + `EmbeddedFinder` (mmap) |  ~9 ms |         ~0.3 MB |       ~185 ns |        ~410 ns |
+| `full.tzb` + `DefaultFinder`         | ~51 ms |         ~195 MB |       ~133 ns |        ~425 ns |
+| `lite.tzb` + `DefaultFinder`         | ~15 ms |          ~40 MB |       ~100 ns |        ~340 ns |
+
+Measured the same way as the table above.
 
 ### Migrating from v1
 
@@ -111,8 +150,8 @@ let full = try DefaultFinder(tzb: try Data(contentsOf: URL(fileURLWithPath: "ful
 ## Accuracy
 
 tzf-swift bundles the topology-simplified dataset from [tzf-dist]
-(`lite.tzb`). There is no full-precision variant in the Swift package, but
-`full.tzb` from a tzf-dist release loads through `init(tzb:)` (see above).
+(`lite.tzb`). For zero simplification error, load `full.tzb` instead; see
+[Full precision](#full-precision).
 
 The Douglas-Peucker simplification uses an epsilon of 0.001 degrees, which caps
 boundary displacement at roughly 111 m by construction. Measured against the
@@ -129,12 +168,14 @@ model, certified via Lipschitz interval subdivision):
 
 In other words, only queries that land within ~111 m of a timezone border can
 ever differ from the full-precision result, and most of that band is far
-narrower. If your use case is sensitive inside that band, load `full.tzb`, or
-use [`ringsaturn/tzf`][tzf] (Go) or [`ringsaturn/tzf-rs`][tzf-rs] (Rust).
+narrower. If your use case is sensitive inside that band, load
+[`full.tzb`](#full-precision), or use [`ringsaturn/tzf`][tzf] (Go) or
+[`ringsaturn/tzf-rs`][tzf-rs] (Rust).
 
 More details: [BORDER_CHANGE.md][border_change] in `ringsaturn/tzf`.
 
 [tzf-dist]: https://github.com/ringsaturn/tzf-dist
+[tzf-dist release]: https://github.com/ringsaturn/tzf-dist/releases
 [tzf]: https://github.com/ringsaturn/tzf
 [tzf-rs]: https://github.com/ringsaturn/tzf-rs
 [border_change]: https://github.com/ringsaturn/tzf/blob/main/BORDER_CHANGE.md
