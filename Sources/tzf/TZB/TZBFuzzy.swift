@@ -15,6 +15,11 @@ struct TZBFuzzyInfo: Sendable {
   let multiDirOff: Int
   let multiValuesOff: Int
   let maxGroupLen: UInt32
+  /// Key-array range `[start, end)` of each zoom level (index = zoom), taken
+  /// from the sorted keys at open: the probe searches only the zooms that
+  /// carry keys, each within its own range, instead of every zoom in
+  /// `aggZoom...idxZoom` over the whole array.
+  let zoomRanges: [(start: UInt32, end: UInt32)]
 }
 
 extension TZBReader {
@@ -53,6 +58,7 @@ extension TZBReader {
     }
 
     var prev: UInt64 = 0
+    var zoomRanges = [(start: UInt32, end: UInt32)](repeating: (0, 0), count: 29)
     for i in 0..<Int(tileCount) {
       let key = u64(keysOff + 8 * i)
       if i > 0 && key <= prev {
@@ -62,6 +68,11 @@ extension TZBReader {
       let z = UInt8(truncatingIfNeeded: key >> 56)
       if z < aggZoom || z > idxZoom {
         throw TZFError.malformed("FUZZY key zoom")
+      }
+      if zoomRanges[Int(z)].end == 0 {
+        zoomRanges[Int(z)] = (UInt32(i), UInt32(i + 1))
+      } else {
+        zoomRanges[Int(z)].end = UInt32(i + 1)
       }
       let value = u16(valuesOff + 2 * i)
       if value & TZB.fuzzyMulti == 0 {
@@ -89,7 +100,7 @@ extension TZBReader {
       idxZoom: idxZoom, aggZoom: aggZoom, tileCount: tileCount,
       multiGroupCount: multiGroupCount, multiValueCount: multiValueCount,
       keysOff: keysOff, valuesOff: valuesOff, multiDirOff: multiDirOff,
-      multiValuesOff: multiValuesOff, maxGroupLen: maxGroupLen)
+      multiValuesOff: multiValuesOff, maxGroupLen: maxGroupLen, zoomRanges: zoomRanges)
   }
 
   @inline(__always)
@@ -103,12 +114,14 @@ extension TZBReader {
     return (u16(off), u16(off + 2))
   }
 
-  /// Binary-searches the sorted key array. Because zoom occupies the key's
-  /// high bits, a per-zoom probe is a single search.
+  /// Binary-searches the sorted key array within the target zoom's range;
+  /// a zoom with no keys costs nothing.
   @inline(__always)
   private func fuzzySearch(_ f: TZBFuzzyInfo, _ target: UInt64) -> UInt32? {
-    var lo: UInt32 = 0
-    var hi = f.tileCount
+    var (lo, hi) = f.zoomRanges[Int(target >> 56)]
+    if lo == hi {
+      return nil
+    }
     while lo < hi {
       let mid = lo + (hi - lo) / 2
       if fuzzyKeyAt(f, mid) < target {

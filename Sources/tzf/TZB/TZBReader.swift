@@ -59,6 +59,20 @@ struct TZBChunkRecord {
   let bbox: TZBBox
 }
 
+/// Latitude-stripe geometry of one group (`k == 0`: no stripes).
+struct TZBGroupStripes: Sendable {
+  var yMin: Int32 = 0
+  var height: UInt32 = 0
+  var k: UInt32 = 0
+  var first: UInt32 = 0
+}
+
+/// One stripe: a run `[first, first + count)` of `stripeChunks`.
+struct TZBStripe: Sendable {
+  let first: UInt32
+  let count: UInt32
+}
+
 /// An owned, immutable, 8-byte-aligned copy of a file's bytes. Owning the
 /// allocation in its own object means it is released exactly once no matter
 /// where `TZBReader.init` throws.
@@ -102,6 +116,23 @@ final class TZBReader: @unchecked Sendable {
   let chunkCount: UInt32
   var grid: TZBGridInfo?
   var fuzzy: TZBFuzzyInfo?
+  /// Union bbox of every run of `chunkBlock` consecutive CHUNKDIR records
+  /// (global chunk index / chunkBlock), built from the validation pass at
+  /// open. Lets the query walk skip a whole block of chunk records at once
+  /// in groups with hundreds of chunks (full-precision rings).
+  private(set) var chunkBlocks: [TZBBox] = []
+  /// Per-group latitude stripes over chunk records. For group g,
+  /// `groupStripes[g]` gives the stripe geometry and the index of its first
+  /// stripe in `stripeDir`; each stripe lists group-local chunk indices in
+  /// `stripeChunks`. Groups with fewer than two chunks have `k == 0`.
+  private(set) var groupStripes: [TZBGroupStripes] = []
+  private(set) var stripeDir: [TZBStripe] = []
+  private(set) var stripeChunks: [UInt16] = []
+
+  /// Chunks per stripe the per-group latitude index aims for.
+  static let stripeChunkTarget: UInt32 = 4
+  /// Chunk records per skip-block entry.
+  static let chunkBlock: UInt32 = 16
 
   // MARK: - Raw loads (little-endian; callers guarantee in-bounds offsets)
 
@@ -312,6 +343,7 @@ final class TZBReader: @unchecked Sendable {
       try validateFuzzy()
     }
     try validateChunkOffsets()
+    try validateGroups()
   }
 
   var dataVersion: String { version }
@@ -416,13 +448,88 @@ final class TZBReader: @unchecked Sendable {
   private func validateChunkOffsets() throws {
     var prev: UInt32 = 0
     let pointsLen = sections[Int(TZB.sectionPoints)].len
+    var blocks = [TZBBox]()
+    blocks.reserveCapacity(Int((chunkCount + Self.chunkBlock - 1) / Self.chunkBlock))
     for i in 0..<chunkCount {
       let c = try chunkAt(i)
       if c.count == 0 || c.off >= pointsLen || (i > 0 && c.off <= prev) {
         throw TZFError.malformed("chunk offset or count")
       }
       prev = c.off
+      if i % Self.chunkBlock == 0 {
+        blocks.append(c.bbox)
+      } else {
+        let b = blocks[blocks.count - 1]
+        blocks[blocks.count - 1] = TZBBox(
+          minX: min(b.minX, c.bbox.minX), minY: min(b.minY, c.bbox.minY),
+          maxX: max(b.maxX, c.bbox.maxX), maxY: max(b.maxY, c.bbox.maxY))
+      }
     }
+    chunkBlocks = blocks
+  }
+
+  /// Every GROUPDIR record's chunk run must exist and its chunk point counts
+  /// must sum to `pointCount`. Checked once here so the query walk can read
+  /// a group record without re-walking its chunks. Also builds the per-group
+  /// latitude stripes.
+  private func validateGroups() throws {
+    var groupStripes = [TZBGroupStripes]()
+    groupStripes.reserveCapacity(Int(groupCount))
+    var stripeDir = [TZBStripe]()
+    var stripeChunks = [UInt16]()
+    var boxes = [TZBBox]()
+    var counts = [UInt32]()
+    var fill = [UInt32]()
+    for i in 0..<groupCount {
+      let g = try groupAt(i)
+      var total = 0
+      boxes.removeAll(keepingCapacity: true)
+      for c in 0..<UInt32(g.count) {
+        let ch = try chunkAt(g.first + c)
+        total += Int(ch.count)
+        boxes.append(ch.bbox)
+      }
+      if total != Int(g.pointCount) {
+        throw TZFError.malformed("group point count")
+      }
+      let count = UInt32(g.count)
+      if count < 2 {
+        groupStripes.append(TZBGroupStripes())
+        continue
+      }
+      let k = min(max(count / Self.stripeChunkTarget, 1), 256)
+      let yMin = g.bbox.minY
+      let height = UInt32(max(Int64(g.bbox.maxY) - Int64(yMin), 1))
+      let first = UInt32(stripeDir.count)
+      func stripeOf(_ y: Int32) -> Int {
+        Int(min(UInt64(max(Int64(y) - Int64(yMin), 0)) * UInt64(k) / UInt64(height), UInt64(k - 1)))
+      }
+      // Bucket chunks into stripes (two passes: count, then fill).
+      counts = [UInt32](repeating: 0, count: Int(k))
+      for b in boxes {
+        for st in stripeOf(b.minY)...stripeOf(b.maxY) {
+          counts[st] += 1
+        }
+      }
+      var acc = UInt32(stripeChunks.count)
+      fill.removeAll(keepingCapacity: true)
+      for c in counts {
+        fill.append(acc)
+        stripeDir.append(TZBStripe(first: acc, count: c))
+        acc += c
+      }
+      stripeChunks.append(contentsOf: repeatElement(0, count: Int(acc) - stripeChunks.count))
+      for (ci, b) in boxes.enumerated() {
+        for st in stripeOf(b.minY)...stripeOf(b.maxY) {
+          stripeChunks[Int(fill[st])] = UInt16(ci)
+          fill[st] += 1
+        }
+      }
+      groupStripes.append(TZBGroupStripes(yMin: yMin, height: height, k: k, first: first))
+    }
+    self.groupStripes = groupStripes
+    self.stripeDir = stripeDir
+    self.stripeChunks = stripeChunks
   }
 
   // MARK: - Directory records
@@ -482,13 +589,6 @@ final class TZBReader: @unchecked Sendable {
       || !v.bbox.inDomain || !TZB.pointInDomain(v.entry) || !TZB.pointInDomain(v.exit)
     {
       throw TZFError.malformed("GROUPDIR record")
-    }
-    var total = 0
-    for i in 0..<UInt32(v.count) {
-      total += Int(try chunkAt(v.first + i).count)
-    }
-    if total != Int(v.pointCount) {
-      throw TZFError.malformed("group point count")
     }
     return v
   }
@@ -723,8 +823,19 @@ final class TZBReader: @unchecked Sendable {
         }
       }
       previousExit = exit
-      if group.bbox.rayRelevant(x, y), try scanGroup(group, p, &inside) {
-        return allowOnEdge
+      if group.bbox.rayRelevant(x, y) {
+        if Double(group.bbox.minX) > x {
+          // Endpoint-parity skip: the whole group lies strictly right of p,
+          // so every crossing of its polyline with the ray is counted and
+          // none of its segments can contain p. The crossing parity is then
+          // decided by the two stored endpoints alone (see `endpointParity`)
+          // — no CHUNKDIR read, no decode.
+          if endpointParity(group.entry, group.exit, y) {
+            inside.toggle()
+          }
+        } else if try scanGroup(word & 0x7fff_ffff, group, p, &inside) {
+          return allowOnEdge
+        }
       }
     }
     if sum < Int(ring.count) || sum - Int(ring.count) != Int(ring.pointCount) {
@@ -743,29 +854,134 @@ final class TZBReader: @unchecked Sendable {
   }
 
   /// Scans one group's chunks; returns true when p lies on a segment.
-  private func scanGroup(_ group: TZBGroupRecord, _ p: Point, _ inside: inout Bool) throws -> Bool {
-    for i in 0..<UInt32(group.count) {
-      let chunkIndex = group.first + i
-      let chunk = try chunkAt(chunkIndex)
-      if !chunk.bbox.rayRelevant(p.x, p.y) {
-        continue
-      }
-      let (last, on) = try scanChunk(chunkIndex, chunk, p, &inside)
-      if on {
-        return true
-      }
-      if i + 1 < UInt32(group.count) {
-        // Joint segment to the next chunk's first point.
-        let next = try chunkAt(chunkIndex + 1)
-        let first = try firstChunkPoint(chunkIndex + 1, next)
-        let res = raycastSeg(last.asPoint, first.asPoint, p)
-        if res.on {
+  ///
+  /// Groups with two or more chunks visit only the chunks listed in the
+  /// latitude stripe holding p.y. The fallback walk (single-chunk groups)
+  /// reads each CHUNKDIR record once: the record that bounds chunk *k*'s
+  /// byte range is chunk *k+1*'s, which becomes the next iteration's chunk.
+  ///
+  /// A ray-relevant chunk whose bbox lies strictly right of p is not
+  /// decoded: its polyline (own segments plus the joint to the next chunk,
+  /// all inside its bbox per spec §6.7) contributes the parity of its two
+  /// endpoints — the chunk's first point and the next chunk's first point,
+  /// or the group's stored last point for the final chunk. Only chunks whose
+  /// bbox straddles p.x are decoded.
+  private func scanGroup(
+    _ groupIndex: UInt32, _ group: TZBGroupRecord, _ p: Point, _ inside: inout Bool
+  ) throws -> Bool {
+    let count = UInt32(group.count)
+    if Int(groupIndex) < groupStripes.count, groupStripes[Int(groupIndex)].k > 0 {
+      let gs = groupStripes[Int(groupIndex)]
+      let d = UInt64(max(Int64(p.y.rounded(.down)) - Int64(gs.yMin), 0))
+      let st = Int(min(d * UInt64(gs.k) / UInt64(gs.height), UInt64(gs.k - 1)))
+      let stripe = stripeDir[Int(gs.first) + st]
+      for s in Int(stripe.first)..<Int(stripe.first + stripe.count) {
+        let i = UInt32(stripeChunks[s])
+        let chunkIndex = group.first + i
+        let chunk = try chunkAt(chunkIndex)
+        if !chunk.bbox.rayRelevant(p.x, p.y) {
+          continue
+        }
+        let next: TZBChunkRecord? = i + 1 < count ? try chunkAt(chunkIndex + 1) : nil
+        let (start, end) = try chunkRange(chunkIndex, chunk, next: next)
+        if Double(chunk.bbox.minX) > p.x {
+          let a = try firstPoint(start, end)
+          let b: I32Point
+          if let next {
+            let (nstart, nend) = try chunkRange(chunkIndex + 1, next, next: nil)
+            b = try firstPoint(nstart, nend)
+          } else {
+            b = group.exit
+          }
+          if endpointParity(a, b, p.y) {
+            inside.toggle()
+          }
+          continue
+        }
+        let (last, on) = try scanChunk(start, end, chunk.count, p, &inside)
+        if on {
           return true
         }
-        if res.inside {
-          inside.toggle()
+        if let next {
+          // Joint segment to the next chunk's first point.
+          let (nstart, nend) = try chunkRange(chunkIndex + 1, next, next: nil)
+          let firstp = try firstPoint(nstart, nend)
+          let res = raycastSeg(last.asPoint, firstp.asPoint, p)
+          if res.on {
+            return true
+          }
+          if res.inside {
+            inside.toggle()
+          }
         }
       }
+      return false
+    }
+
+    var chunk = try chunkAt(group.first)
+    // First point of `chunk` when the previous iteration already read it (as
+    // the far end of its own polyline), so a run of skipped chunks costs one
+    // first-point read per chunk rather than two.
+    var chunkFirst: I32Point? = nil
+    var i: UInt32 = 0
+    while i < count {
+      let chunkIndex = group.first + i
+      // Skip-block test: the block's union bbox covers every chunk in it
+      // (joints included, §6.7), so an irrelevant block has no relevant
+      // chunk. Blocks are global-index aligned; the clamp to the group end
+      // keeps a block shared with the next group sound.
+      if chunkIndex % Self.chunkBlock == 0
+        && !chunkBlocks[Int(chunkIndex / Self.chunkBlock)].rayRelevant(p.x, p.y)
+      {
+        i = min(i + Self.chunkBlock, count)
+        if i < count {
+          chunk = try chunkAt(group.first + i)
+        }
+        chunkFirst = nil
+        continue
+      }
+      let next: TZBChunkRecord? = i + 1 < count ? try chunkAt(chunkIndex + 1) : nil
+      var nextFirst: I32Point? = nil
+      if chunk.bbox.rayRelevant(p.x, p.y) {
+        let (start, end) = try chunkRange(chunkIndex, chunk, next: next)
+        if Double(chunk.bbox.minX) > p.x {
+          let a = try chunkFirst ?? firstPoint(start, end)
+          let b: I32Point
+          if let next {
+            let (nstart, nend) = try chunkRange(chunkIndex + 1, next, next: nil)
+            b = try firstPoint(nstart, nend)
+            nextFirst = b
+          } else {
+            b = group.exit
+          }
+          if endpointParity(a, b, p.y) {
+            inside.toggle()
+          }
+        } else {
+          let (last, on) = try scanChunk(start, end, chunk.count, p, &inside)
+          if on {
+            return true
+          }
+          if let next {
+            // Joint segment to the next chunk's first point.
+            let (nstart, nend) = try chunkRange(chunkIndex + 1, next, next: nil)
+            let first = try firstPoint(nstart, nend)
+            let res = raycastSeg(last.asPoint, first.asPoint, p)
+            if res.on {
+              return true
+            }
+            if res.inside {
+              inside.toggle()
+            }
+            nextFirst = first
+          }
+        }
+      }
+      if let next {
+        chunk = next
+      }
+      chunkFirst = nextFirst
+      i += 1
     }
     return false
   }
@@ -773,23 +989,34 @@ final class TZBReader: @unchecked Sendable {
   /// Evaluates one chunk's internal segments; returns the chunk's last point
   /// and whether p lay on any segment.
   private func scanChunk(
-    _ index: UInt32, _ chunk: TZBChunkRecord, _ p: Point, _ inside: inout Bool
+    _ start: Int, _ end: Int, _ count: UInt16, _ p: Point, _ inside: inout Bool
   ) throws -> (I32Point, Bool) {
-    let (start, end) = try chunkRange(index, chunk)
     var cursor = StreamCursor(data: base, pos: start, end: end)
     var prev = I32Point(x: try cursor.varint(), y: try cursor.varint())
     if !TZB.pointInDomain(prev) {
       throw TZFError.malformed("chunk coordinate domain")
     }
     var onSegment = false
-    for _ in 1..<Int(chunk.count) {
+    // Integer pre-filter: a segment strictly above or below the query
+    // latitude, or entirely left of the query longitude, can neither be
+    // crossed by the leftward ray nor contain p. Conservative in the rounding
+    // direction, so it never rejects what raycastSeg would keep. p is inside
+    // the storage domain here (the GRID step rejected anything else), so the
+    // scaled coordinates fit Int32.
+    let yLo = Int32(p.y.rounded(.down))
+    let yHi = Int32(p.y.rounded(.up))
+    let xLo = Int32(p.x.rounded(.down))
+    for _ in 1..<Int(count) {
       let dx = try cursor.varint()
       let dy = try cursor.varint()
       let next = I32Point(x: try addDelta(prev.x, dx), y: try addDelta(prev.y, dy))
       if !TZB.pointInDomain(next) {
         throw TZFError.malformed("chunk coordinate domain")
       }
-      if !onSegment {
+      let skip =
+        (prev.y < yLo && next.y < yLo) || (prev.y > yHi && next.y > yHi)
+        || (prev.x < xLo && next.x < xLo)
+      if !onSegment && !skip {
         let res = raycastSeg(prev.asPoint, next.asPoint, p)
         if res.on {
           onSegment = true
@@ -805,8 +1032,9 @@ final class TZBReader: @unchecked Sendable {
     return (prev, onSegment)
   }
 
-  func firstChunkPoint(_ index: UInt32, _ chunk: TZBChunkRecord) throws -> I32Point {
-    let (start, end) = try chunkRange(index, chunk)
+  /// The absolute first point of a chunk stream (two varints, O(1)).
+  @inline(__always)
+  private func firstPoint(_ start: Int, _ end: Int) throws -> I32Point {
     var cursor = StreamCursor(data: base, pos: start, end: end)
     let p = I32Point(x: try cursor.varint(), y: try cursor.varint())
     if !TZB.pointInDomain(p) {
@@ -817,13 +1045,16 @@ final class TZBReader: @unchecked Sendable {
 
   /// The absolute byte range of one chunk's stream: `[point_off_k,
   /// point_off_{k+1})`, the last chunk ending at the POINTS section end.
+  /// `next` is chunk *k+1*'s record when the caller already holds it.
   @inline(__always)
-  func chunkRange(_ index: UInt32, _ chunk: TZBChunkRecord) throws -> (Int, Int) {
+  func chunkRange(_ index: UInt32, _ chunk: TZBChunkRecord, next: TZBChunkRecord?) throws
+    -> (Int, Int)
+  {
     let points = sections[Int(TZB.sectionPoints)]
     let start = Int(points.off) + Int(chunk.off)
     let end: Int
     if index + 1 < chunkCount {
-      end = Int(points.off) + Int(try chunkAt(index + 1).off)
+      end = Int(points.off) + Int(try next?.off ?? chunkAt(index + 1).off)
     } else {
       end = points.end
     }
@@ -837,7 +1068,7 @@ final class TZBReader: @unchecked Sendable {
   func decodeChunkPoints(_ index: UInt32, _ chunk: TZBChunkRecord, into out: inout [I32Point])
     throws
   {
-    let (start, end) = try chunkRange(index, chunk)
+    let (start, end) = try chunkRange(index, chunk, next: nil)
     var cursor = StreamCursor(data: base, pos: start, end: end)
     var prev = I32Point(x: try cursor.varint(), y: try cursor.varint())
     if !TZB.pointInDomain(prev) {
@@ -857,4 +1088,18 @@ final class TZBReader: @unchecked Sendable {
       throw TZFError.malformed("chunk termination")
     }
   }
+}
+
+/// Crossing parity of a polyline from `a` to `b` that lies entirely strictly
+/// right of the query point, against the horizontal ray at latitude `py`.
+///
+/// Every crossing of such a polyline is counted by the ray (`raycastSeg`
+/// counts crossings at x ≥ p.x), and no segment can contain p, so the number
+/// of crossings has the parity of "exactly one endpoint is above py".
+/// "Above" is `y > py`: `raycastSeg` nudges `py` upward off any vertex it
+/// equals, so a vertex exactly at `py` counts as below — the same half-open
+/// rule applied per segment, which telescopes over the polyline.
+@inline(__always)
+func endpointParity(_ a: I32Point, _ b: I32Point, _ py: Double) -> Bool {
+  (Double(a.y) > py) != (Double(b.y) > py)
 }

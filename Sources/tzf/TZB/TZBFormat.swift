@@ -191,8 +191,36 @@ struct StreamCursor {
 
   @inline(__always)
   mutating func varint() throws -> Int32 {
-    var u: UInt32 = 0
-    for i in 0..<5 {
+    if pos >= end {
+      throw TZFError.malformed("truncated varint")
+    }
+    let b0 = data.load(fromByteOffset: pos, as: UInt8.self)
+    // One- and two-byte deltas are ~98% of quantized boundary data, so both
+    // are inlined; longer ones take the out-of-line slow path.
+    if b0 & 0x80 == 0 {
+      pos += 1
+      let u = UInt32(b0)
+      return Int32(bitPattern: (u >> 1) ^ (0 &- (u & 1)))
+    }
+    if pos + 1 < end {
+      let b1 = data.load(fromByteOffset: pos + 1, as: UInt8.self)
+      if b1 & 0x80 == 0 {
+        if b1 == 0 {
+          throw TZFError.malformed("nonminimal varint")
+        }
+        pos += 2
+        let u = UInt32(b0 & 0x7f) | UInt32(b1) << 7
+        return Int32(bitPattern: (u >> 1) ^ (0 &- (u & 1)))
+      }
+    }
+    return try varintSlow(UInt32(b0 & 0x7f))
+  }
+
+  @inline(never)
+  private mutating func varintSlow(_ low: UInt32) throws -> Int32 {
+    var u = low
+    pos += 1
+    for i in 1..<5 {
       if pos >= end {
         throw TZFError.malformed("truncated varint")
       }
@@ -203,7 +231,7 @@ struct StreamCursor {
       }
       u |= UInt32(b & 0x7f) << (7 * UInt32(i))
       if b & 0x80 == 0 {
-        if i > 0 && b == 0 {
+        if b == 0 {
           throw TZFError.malformed("nonminimal varint")
         }
         return Int32(bitPattern: (u >> 1) ^ (0 &- (u & 1)))

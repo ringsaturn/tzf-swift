@@ -252,91 +252,280 @@ func assembleItems(names: [String], polygons: [[ExpandedPolygon]]) -> [Item] {
 
 // MARK: - FUZZY fast path
 
-/// The preindex tile fast path rebuilt out of a file's FUZZY section. A
-/// query it cannot answer falls through to the polygon finder.
+/// The preindex tile fast path rebuilt out of a file's FUZZY section, as a
+/// flat tile grid. A query it cannot answer falls through to the polygon
+/// finder.
+///
+/// The root is a dense `2^rootZoom` × `2^rootZoom` array of nodes. Below it,
+/// every two zooms form one block level down to `leafZoom`, the finest zoom
+/// any tile has: a node whose area holds finer tiles points to a block of
+/// 4 × 4 child nodes. A node is a timezone index (`< blockBase`), a block
+/// pointer (`blockBase + block`), or `noTile`. A lookup is one root read plus
+/// one read per block level, replacing a hash probe per zoom.
+///
+/// Answers are those of probing every zoom from `aggZoom` to `idxZoom`,
+/// coarsest first, with multi-name tiles resolving to their first name: the
+/// grid is built finest tiles first, so a coarser tile overwrites the area of
+/// any finer one. Port of tzf-rs `FuzzyIndex` (2.3.0).
 final class FuzzyIndex: Sendable {
-  let idxZoom: UInt8
-  let aggZoom: UInt8
-  /// Value ≥ 0 → single timezone index. Value < 0 → `-(spanIdx + 1)`, where
-  /// `spanIdx` indexes `multiSpans` for a `(start, count)` into `multiStore`.
-  let tiles: [UInt64: Int32]
-  let multiSpans: [(start: Int32, count: Int32)]
-  let multiStore: [UInt16]
-  /// Every tile key in ascending order (coarsest zoom first, since the zoom
-  /// lives in the key's high bits); the deterministic order for exports.
-  let sortedKeys: [UInt64]
+  /// Side of a block: each block level refines a node by two zooms.
+  static let blockSide: UInt32 = 4
+  static let blockCells = 16
+  /// The finest root zoom: 4^8 = 65,536 nodes (128 KB).
+  static let maxRootZoom: UInt8 = 8
+  /// A node no tile covers.
+  static let noTile = UInt16.max
+  /// The wider node used while building, before identical blocks are merged.
+  static let buildNoTile = UInt32.max
 
-  /// Rebuilds the preindex map from a file's FUZZY section: one pass over the
-  /// sorted tile keys. `nil` when the file carries no FUZZY section.
+  let idxZoom: UInt8
+  let rootZoom: UInt8
+  let leafZoom: UInt8
+  let blockBase: UInt16
+  let root: [UInt16]
+  let blocks: [UInt16]
+  /// Every tile in ascending key order (coarsest zoom first, since the zoom
+  /// lives in the key's high bits); the deterministic order for exports.
+  let entries: [(key: UInt64, indices: [UInt16])]
+
+  /// Rebuilds the preindex tile grid from a file's FUZZY section. `nil` when
+  /// the file carries no FUZZY section.
   init?(reader: TZBReader) throws {
     guard let (idxZoom, aggZoom) = reader.fuzzyZooms else { return nil }
     let entries = try reader.fuzzyEntries()
-    var tiles = [UInt64: Int32]()
+    let tzCount = reader.timezoneCount
+    guard tzCount < UInt32(Self.noTile) else {
+      throw TZFError.malformed("too many timezones for the FUZZY grid")
+    }
+    let blockBase = tzCount
+
+    // Only zooms in aggZoom...idxZoom are ever probed.
+    var tiles = [(x: UInt32, y: UInt32, z: UInt8, value: UInt32)]()
     tiles.reserveCapacity(entries.count)
-    var spans = [(start: Int32, count: Int32)]()
-    var store = [UInt16]()
-    var keys = [UInt64]()
-    keys.reserveCapacity(entries.count)
     for (key, indices) in entries {
-      keys.append(key)
-      if indices.count == 1 {
-        tiles[key] = Int32(indices[0])
-      } else {
-        let spanIdx = Int32(spans.count)
-        spans.append((start: Int32(store.count), count: Int32(indices.count)))
-        store.append(contentsOf: indices)
-        tiles[key] = -(spanIdx + 1)
+      let (x, y, z) = TileID(raw: key).xyz
+      if z >= aggZoom && z <= idxZoom {
+        tiles.append((x, y, z, UInt32(indices[0])))
       }
     }
+    let leafZoom = tiles.map(\.z).max() ?? aggZoom
+    // Block levels sit every two zooms above the leaf.
+    let rootZoom =
+      leafZoom <= Self.maxRootZoom
+      ? leafZoom : Self.maxRootZoom - (leafZoom - Self.maxRootZoom) % 2
+
+    // Finest first: a coarser tile then overwrites any finer one under it.
+    // Tiles of one zoom never overlap, so the order within a zoom is free.
+    tiles.sort { $0.z > $1.z }
+    let side = 1 << Int(rootZoom)
+    var root = [UInt32](repeating: Self.buildNoTile, count: side * side)
+    var blocks = [UInt32]()
+    for t in tiles {
+      let (x, y, z, value) = t
+      if z <= rootZoom {
+        let span = UInt32(1) << UInt32(rootZoom - z)
+        for ry in (y * span)..<((y + 1) * span) {
+          let row = Int(ry) * side
+          for rx in Int(x * span)..<Int((x + 1) * span) {
+            root[row + rx] = value
+          }
+        }
+        continue
+      }
+      // The block level holding z: the shallowest level at or below it.
+      let level = rootZoom + (z - rootZoom + 1) / 2 * 2
+      // Its top-left cell at that level and the cells it spans there.
+      let span = UInt32(1) << UInt32(level - z)
+      let lx = x * span
+      let ly = y * span
+      let shift = UInt32(level - rootZoom)
+      // The node being descended through: a root position, then a position
+      // in `blocks`.
+      var atRoot = true
+      var pos = Int(ly >> shift) * side + Int(lx >> shift)
+      var depth = rootZoom
+      while true {
+        var node = atRoot ? root[pos] : blocks[pos]
+        if node == Self.buildNoTile {
+          // Descend into a fresh block.
+          let b = UInt64(blocks.count / Self.blockCells) + UInt64(blockBase)
+          guard b < UInt64(Self.buildNoTile) else {
+            throw TZFError.malformed("FUZZY grid exceeds its node range")
+          }
+          node = UInt32(b)
+          if atRoot {
+            root[pos] = node
+          } else {
+            blocks[pos] = node
+          }
+          blocks.append(contentsOf: repeatElement(Self.buildNoTile, count: Self.blockCells))
+        } else if node < blockBase {
+          // Already covered by a coarser tile, which wins.
+          break
+        }
+        let base = Int(node - blockBase) * Self.blockCells
+        depth += 2
+        if depth == level {
+          // span ≤ 2 here, and an aligned span never crosses the block.
+          for cy in ly..<(ly + span) {
+            for cx in lx..<(lx + span) {
+              blocks[base + Self.childSlot(cx, cy, 0)] = value
+            }
+          }
+          break
+        }
+        atRoot = false
+        pos = base + Self.childSlot(lx, ly, level - depth)
+      }
+    }
+
+    let (cRoot, cBlocks) = try Self.compact(root: root, blocks: blocks, blockBase: blockBase)
     self.idxZoom = idxZoom
-    self.aggZoom = aggZoom
-    self.tiles = tiles
-    self.multiSpans = spans
-    self.multiStore = store
-    self.sortedKeys = keys
+    self.rootZoom = rootZoom
+    self.leafZoom = leafZoom
+    self.blockBase = UInt16(blockBase)
+    self.root = cRoot
+    self.blocks = cBlocks
+    self.entries = entries
   }
 
+  /// Position inside a block of the child holding cell (x, y), where the
+  /// cells are `below` zooms finer than the block's children.
   @inline(__always)
-  private func first(_ value: Int32) -> Int {
-    if value >= 0 { return Int(value) }
-    let span = multiSpans[Int(-(value + 1))]
-    return Int(multiStore[Int(span.start)])
+  static func childSlot(_ x: UInt32, _ y: UInt32, _ below: UInt8) -> Int {
+    let mask = blockSide - 1
+    let b = UInt32(below)
+    return Int(((y >> b) & mask) * blockSide + ((x >> b) & mask))
   }
 
-  @inline(__always)
-  private func indices(_ value: Int32) -> ArraySlice<UInt16> {
-    if value >= 0 { return [UInt16(value)][...] }
-    let span = multiSpans[Int(-(value + 1))]
-    return multiStore[Int(span.start)..<Int(span.start + span.count)]
+  /// Merges identical blocks and narrows the nodes to `UInt16`.
+  ///
+  /// The grid is read-only once built, so blocks with the same content can
+  /// be shared: on the bundled data about half of them repeat. A block is
+  /// always created after its parent, so walking blocks from the last one
+  /// back meets every child before its parent, and a parent's content is
+  /// compared with its child pointers already merged. Blocks no node reaches
+  /// (their area was overwritten by a coarser tile) are dropped.
+  private static func compact(root: [UInt32], blocks: [UInt32], blockBase: UInt32) throws
+    -> ([UInt16], [UInt16])
+  {
+    func isBlock(_ v: UInt32) -> Bool { v != buildNoTile && v >= blockBase }
+    let count = blocks.count / blockCells
+    var reachable = [Bool](repeating: false, count: count)
+    for v in root where isBlock(v) {
+      reachable[Int(v - blockBase)] = true
+    }
+    // Children have larger indices than their parents.
+    for b in 0..<count where reachable[b] {
+      for v in blocks[(b * blockCells)..<((b + 1) * blockCells)] where isBlock(v) {
+        reachable[Int(v - blockBase)] = true
+      }
+    }
+
+    var remap = [UInt32](repeating: 0, count: count)
+    func narrow(_ v: UInt32) throws -> UInt16 {
+      let w: UInt32
+      if isBlock(v) {
+        w = blockBase + remap[Int(v - blockBase)]
+      } else if v == buildNoTile {
+        return noTile
+      } else {
+        w = v
+      }
+      guard w < UInt32(noTile) else {
+        throw TZFError.malformed("FUZZY grid exceeds its node range")
+      }
+      return UInt16(w)
+    }
+    var seen = [[UInt16]: UInt32]()
+    seen.reserveCapacity(count)
+    // Merged blocks in the order first met (children first); reversed below
+    // so parents precede children in memory, as they did when built.
+    var merged = [[UInt16]]()
+    for b in stride(from: count - 1, through: 0, by: -1) where reachable[b] {
+      var cells = [UInt16]()
+      cells.reserveCapacity(blockCells)
+      for v in blocks[(b * blockCells)..<((b + 1) * blockCells)] {
+        cells.append(try narrow(v))
+      }
+      if let id = seen[cells] {
+        remap[b] = id
+      } else {
+        let id = UInt32(merged.count)
+        seen[cells] = id
+        merged.append(cells)
+        remap[b] = id
+      }
+    }
+    // Reverse the merged order: id i becomes last - i.
+    let last = UInt16(max(merged.count, 1) - 1)
+    let base16 = UInt16(blockBase)
+    func flip(_ v: UInt16) -> UInt16 {
+      if v != noTile && UInt32(v) >= blockBase {
+        return base16 + (last - (v - base16))
+      }
+      return v
+    }
+    var outBlocks = [UInt16]()
+    outBlocks.reserveCapacity(merged.count * blockCells)
+    for cells in merged.reversed() {
+      for v in cells {
+        outBlocks.append(flip(v))
+      }
+    }
+    var outRoot = [UInt16]()
+    outRoot.reserveCapacity(root.count)
+    for v in root {
+      outRoot.append(flip(try narrow(v)))
+    }
+    return (outRoot, outBlocks)
   }
 
-  /// The tile answer for an in-domain (lng, lat), coarsest zoom first;
-  /// multi-name tiles resolve to the group's first entry (first-listed
-  /// wins). `nil` means no tile covers the point.
+  /// The tile answer for (lng, lat), coarsest zoom first; multi-name tiles
+  /// resolve to the group's first entry (first-listed wins). `nil` means no
+  /// tile covers the point and the caller falls back to polygons.
   @inline(__always)
   func get(lng: Double, lat: Double) -> Int? {
-    let tile = TileID(lng: lng, lat: lat, zoom: UInt32(idxZoom))
-    for z in aggZoom...idxZoom {
-      if let value = tiles[tile.shift(idxZoom - z).raw] {
-        return first(value)
+    // NaN fails every comparison, so it is rejected here too.
+    guard lng >= -180.0 && lng <= 180.0 && lat >= -90.0 && lat <= 90.0 else {
+      return nil
+    }
+    // Derived from the idxZoom tile exactly as the per-zoom probe did, so
+    // float rounding at tile edges cannot change an answer.
+    let (x, y, _) = TileID(lng: lng, lat: lat, zoom: UInt32(idxZoom))
+      .shift(idxZoom - leafZoom).xyz
+    // lng = 180 maps to column 2^zoom, one past the last tile: no tile key
+    // the per-zoom probe could match, so no grid cell either.
+    let leafSide = UInt32(1) << UInt32(leafZoom)
+    if x >= leafSide || y >= leafSide {
+      return nil
+    }
+    let shift = UInt32(leafZoom - rootZoom)
+    return root.withUnsafeBufferPointer { rootBuf in
+      blocks.withUnsafeBufferPointer { blockBuf in
+        var node = rootBuf[Int(y >> shift) << Int(rootZoom) | Int(x >> shift)]
+        var depth = rootZoom
+        while node != Self.noTile && node >= blockBase {
+          depth += 2
+          let base = Int(node - blockBase) * Self.blockCells
+          node = blockBuf[base + Self.childSlot(x, y, leafZoom - depth)]
+        }
+        return node == Self.noTile ? nil : Int(node)
       }
     }
-    return nil
   }
 
   /// All tile keys carrying any of the given timezone indices, ascending.
   func tileKeys(for wanted: Set<UInt16>) -> [UInt64] {
-    sortedKeys.filter { key in
-      indices(tiles[key]!).contains { wanted.contains($0) }
-    }
+    entries.filter { $0.indices.contains { wanted.contains($0) } }.map(\.key)
   }
 
   /// Keys grouped by the timezone index they carry (a boundary tile lands in
   /// every group it names); each group ascending.
   func tileKeysGrouped() -> [UInt16: [UInt64]] {
     var grouped = [UInt16: [UInt64]]()
-    for key in sortedKeys {
-      for idx in indices(tiles[key]!) {
+    for (key, indices) in entries {
+      for idx in indices {
         grouped[idx, default: []].append(key)
       }
     }
