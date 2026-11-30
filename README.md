@@ -152,14 +152,14 @@ Benchmark Summary:
 
 | Implementation                          | Test Scale | Execution Time (ms) | Success Rate | Operations per Second (op/sec) | Time per Op | Memory Usage (Peak MB) | Instructions |
 | --------------------------------------- | ---------- | ------------------- | ------------ | ------------------------------ | ----------- | ---------------------- | ------------ |
-| `TZF.DefaultFinder`                     | 1,000,000  | 543                 | 100%         | ~1,841,620                     | 543 ns      | 203                    | ~3.9 G       |
-| `TZF.DefaultFinder.getTimezones`        | 1,000,000  | 1,320               | 100%         | ~757,575                       | 1.3 μs      | 203                    | 12 G         |
-| `TZF.EmbeddedFinder`                    | 1,000,000  | 1,186               | 100%         | ~843,170                       | 1.2 μs      | 169                    | 12 G         |
-| `TZF.DefaultFinder (init)`              | per load   | 16.000              | 100%         | ~62                            | 16.0 ms     | 77                     | ~0.4 G       |
-| `TZF.EmbeddedFinder (init)`             | per load   | 2.085               | 100%         | ~479                           | 2.1 ms      | 24                     | ~0.0 G       |
-| `LatLongToTimezone`                     | 100,000    | 20                  | 100%         | ~5,000,000                     | 200 ns      | 168                    | ~0.2 G       |
-| `SwiftTimeZoneLookup.simple`            | 10,000     | 3,047               | 100%         | ~3,281                         | 304.7 μs    | 172                    | 37 G         |
-| `SwiftTimeZoneLookup.lookup`            | 10,000     | 3,026               | 100%         | ~3,304                         | 302.6 μs    | 172                    | 37 G         |
+| `TZF.DefaultFinder`                     | 1,000,000  | 256                 | 100%         | ~3,906,250                     | 256 ns      | 209                    | ~2.7 G       |
+| `TZF.DefaultFinder.getTimezones`        | 1,000,000  | 728                 | 100%         | ~1,373,626                     | 728 ns      | 207                    | ~6.0 G       |
+| `TZF.EmbeddedFinder`                    | 1,000,000  | 386                 | 100%         | ~2,590,673                     | 386 ns      | 170                    | ~4.1 G       |
+| `TZF.DefaultFinder (init)`              | per load   | 17.000              | 100%         | ~58                            | 17.0 ms     | 77                     | ~0.5 G       |
+| `TZF.EmbeddedFinder (init)`             | per load   | 2.367               | 100%         | ~422                           | 2.4 ms      | 25                     | ~0.0 G       |
+| `LatLongToTimezone`                     | 100,000    | 20                  | 100%         | ~5,000,000                     | 200 ns      | 171                    | ~0.2 G       |
+| `SwiftTimeZoneLookup.simple`            | 10,000     | 2,382               | 100%         | ~4,198                         | 238.2 μs    | 170                    | 38 G         |
+| `SwiftTimeZoneLookup.lookup`            | 10,000     | 2,344               | 100%         | ~4,266                         | 234.4 μs    | 170                    | 37 G         |
 
 Full benchmark results can be viewed in [benchmark_baseline.txt](./benchmark_baseline.txt).
 

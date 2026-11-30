@@ -11,44 +11,43 @@ Running Benchmarks
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K  1% [                                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 10% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K 15% [---------                                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
-[1A[K 25% [---------------                                             ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 30% [------------------                                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 40% [------------------------                                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
-[1A[K 45% [---------------------------                                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
-[1A[K 55% [---------------------------------                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
-[1A[K 65% [---------------------------------------                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K 60% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K 70% [------------------------------------------                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 75% [---------------------------------------------               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K 85% [---------------------------------------------------         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
-[1A[K 95% [---------------------------------------------------------   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K 90% [------------------------------------------------------      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
+[1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 [1A[K  2% [-                                                           ] ETA: 00:00:02 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 [1A[K 10% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 18% [----------                                                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 23% [-------------                                               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 33% [-------------------                                         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 39% [-----------------------                                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 45% [---------------------------                                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 56% [----------------------------------                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 63% [-------------------------------------                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 71% [------------------------------------------                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 22% [-------------                                               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 31% [------------------                                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 42% [-------------------------                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 53% [-------------------------------                             ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 61% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 65% [---------------------------------------                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 [1A[K 75% [---------------------------------------------               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 [1A[K 85% [---------------------------------------------------         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
-[1A[K 93% [-------------------------------------------------------     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
+[1A[K 94% [--------------------------------------------------------    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K  1% [                                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K  7% [----                                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K 16% [---------                                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K  1% [                                                            ] ETA: 00:00:02 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 11% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
 [1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K 28% [-----------------                                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K 48% [----------------------------                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 37% [----------------------                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
 [1A[K 63% [-------------------------------------                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K 78% [----------------------------------------------              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
-[1A[K 92% [-------------------------------------------------------     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 75% [---------------------------------------------               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 87% [----------------------------------------------------        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
+[1A[K 99% [----------------------------------------------------------- ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.lookup.random.10_thousand
@@ -56,14 +55,14 @@ Running Benchmarks
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
 [1A[K  1% [                                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K  8% [----                                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 16% [---------                                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 21% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 28% [----------------                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 45% [---------------------------                                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 62% [-------------------------------------                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 78% [----------------------------------------------              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
-[1A[K 93% [-------------------------------------------------------     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 11% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 37% [----------------------                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 49% [-----------------------------                               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 61% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 73% [-------------------------------------------                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 86% [---------------------------------------------------         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
+[1A[K 97% [----------------------------------------------------------  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:OtherPackageToCompare.SwiftTimeZoneLookup.simple.random.10_thousand
@@ -71,83 +70,87 @@ Running Benchmarks
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K  1% [                                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K  6% [---                                                         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 30% [------------------                                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 40% [------------------------                                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K  8% [----                                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 15% [---------                                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 25% [---------------                                             ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 35% [---------------------                                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 45% [---------------------------                                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 60% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 70% [------------------------------------------                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
-[1A[K 80% [------------------------------------------------            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 55% [---------------------------------                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 65% [---------------------------------------                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
+[1A[K 75% [---------------------------------------------               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K 85% [---------------------------------------------------         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K 95% [---------------------------------------------------------   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.per_call
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
-[1A[K 55% [---------------------------------                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
+[1A[K 25% [---------------                                             ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
+[1A[K 51% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
+[1A[K 77% [----------------------------------------------              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezone.random.1_million
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezones.random.1_million
+[1A[K 72% [-------------------------------------------                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezones.random.1_million
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.getTimezones.random.1_million
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
 [1A[K  2% [-                                                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 10% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 28% [----------------                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 36% [---------------------                                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 40% [------------------------                                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 44% [--------------------------                                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 52% [-------------------------------                             ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 57% [----------------------------------                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 68% [----------------------------------------                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 78% [----------------------------------------------              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 88% [----------------------------------------------------        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
-[1A[K 98% [----------------------------------------------------------  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 12% [-------                                                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 16% [---------                                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 22% [-------------                                               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 32% [-------------------                                         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 42% [-------------------------                                   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 60% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 66% [---------------------------------------                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 74% [--------------------------------------------                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 82% [-------------------------------------------------           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K 92% [-------------------------------------------------------     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
+[1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.DefaultFinder.init
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K  1% [                                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 10% [------                                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
+[1A[K  8% [----                                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K 30% [------------------                                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K 40% [------------------------                                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 55% [---------------------------------                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 65% [---------------------------------------                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 75% [---------------------------------------------               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 85% [---------------------------------------------------         ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
-[1A[K 95% [---------------------------------------------------------   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
+[1A[K 60% [------------------------------------                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
+[1A[K 70% [------------------------------------------                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
+[1A[K 80% [------------------------------------------------            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
+[1A[K 90% [------------------------------------------------------      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.per_call
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.random.1_million
+[1A[K 38% [----------------------                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.random.1_million
+[1A[K 77% [----------------------------------------------              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.random.1_million
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.getTimezone.random.1_million
 
 [1A[K  0% [                                                            ] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
 [1A[K  2% [-                                                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K  8% [----                                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 18% [----------                                                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 22% [-------------                                               ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 28% [----------------                                            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 38% [----------------------                                      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 12% [-------                                                     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 20% [------------                                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 24% [--------------                                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 34% [--------------------                                        ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
 [1A[K 44% [--------------------------                                  ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 50% [------------------------------                              ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 57% [----------------------------------                          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 68% [----------------------------------------                    ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 74% [--------------------------------------------                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 84% [--------------------------------------------------          ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K 92% [-------------------------------------------------------     ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
-[1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 48% [----------------------------                                ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 56% [---------------------------------                           ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 62% [-------------------------------------                       ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 72% [-------------------------------------------                 ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 80% [------------------------------------------------            ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 90% [------------------------------------------------------      ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
+[1A[K 96% [---------------------------------------------------------   ] ETA: 00:00:01 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
 [1A[K100% [------------------------------------------------------------] ETA: 00:00:00 | TimezoneFinderBenchmarks:TZF.EmbeddedFinder.init
 
-=======================================================================================================
+======================================================================================================
 Baseline 'Current_run'
-=======================================================================================================
+======================================================================================================
 
 Host 'Han-XiaodeMacBook-Pro.local' with 16 'arm64' processors with 128 GB memory, running:
-Darwin Kernel Version 25.6.0: Fri Jul 31 19:18:53 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_T6031
+Darwin Kernel Version 27.2.0: Wed Oct 14 23:47:32 PDT 2026; root:xnu-13432.41.4~25/RELEASE_ARM64_T6031
 
 ========================
 TimezoneFinderBenchmarks
@@ -163,9 +166,9 @@ OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         5 │     10000 │
+│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         2 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions *                      │      2575 │      2895 │      3149 │      3689 │      4203 │      6219 │    173386 │     10000 │
+│ Instructions (K) *                  │         0 │        11 │        11 │        12 │        13 │        16 │       169 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -177,11 +180,11 @@ OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       166 │       166 │       167 │       167 │       167 │       167 │       167 │     10000 │
+│ Memory (resident peak) (M)          │       168 │       168 │       168 │       168 │       168 │       168 │       168 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │     10000 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │         0 │       705 │       721 │       737 │       737 │       737 │     10000 │
+│ Memory Δ (resident peak) (K)        │         0 │       524 │       524 │       524 │       524 │       524 │       524 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -195,127 +198,127 @@ OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         1 │         1 │         2 │         2 │         2 │         2 │         2 │     10000 │
+│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (K)              │      1845 │      1264 │      1093 │       924 │       774 │       212 │         8 │     10000 │
+│ Throughput (# / s) (K)              │      1600 │      1199 │      1091 │       889 │       686 │       200 │        18 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ns) *            │      1208 │      1417 │      1542 │      1791 │      2042 │      3001 │     35458 │     10000 │
+│ Time (system CPU) (ns) *            │      1333 │      1500 │      1583 │      1667 │      1959 │      5167 │     50791 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ns) *             │      1749 │      2127 │      2333 │      2667 │      3125 │      6503 │     42208 │     10000 │
+│ Time (total CPU) (ns) *             │      1917 │      2251 │      2335 │      2583 │      3001 │      6503 │     56166 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ns) *              │       458 │       667 │       750 │       875 │      1083 │      4211 │     18000 │     10000 │
+│ Time (user CPU) (ns) *              │       458 │       708 │       791 │       916 │      1083 │      4291 │     10000 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ns) *            │       542 │       792 │       916 │      1083 │      1292 │      4667 │    131292 │     10000 │
+│ Time (wall clock) (ns) *            │       625 │       834 │       917 │      1125 │      1458 │      5003 │     54583 │     10000 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 OtherPackageToCompare.LatLongToTimezone.latLngToTimezoneString.random.100_thousand
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         1 │         3 │         5 │         7 │        10 │        65 │        65 │        47 │
+│ Context switches                    │         1 │         3 │         4 │         6 │         8 │        13 │        13 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (M) *                  │       223 │       223 │       224 │       224 │       224 │       238 │       238 │        47 │
+│ Instructions (M) *                  │       222 │       222 │       222 │       223 │       223 │       239 │       239 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       167 │       168 │       168 │       168 │       168 │       168 │       168 │        47 │
+│ Memory (resident peak) (M)          │       170 │       171 │       171 │       171 │       171 │       171 │       171 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │        47 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │        16 │       377 │       393 │       410 │       426 │       426 │       426 │        47 │
+│ Memory Δ (resident peak) (K)        │        16 │       361 │       361 │       377 │       393 │       393 │       393 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (K) *                      │       184 │       184 │       184 │       185 │       185 │       185 │       185 │        47 │
+│ Releases (K) *                      │       183 │       184 │       184 │       184 │       185 │       185 │       185 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains (K) *                       │       184 │       184 │       184 │       185 │       185 │       185 │       185 │        47 │
+│ Retains (K) *                       │       183 │       184 │       184 │       184 │       185 │       185 │       185 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │         6 │         7 │        10 │        12 │        12 │        19 │        19 │        47 │
+│ Syscalls (total) *                  │         5 │         8 │        11 │        12 │        14 │        19 │        19 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        47 │
+│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │        47 │
+│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │        47 │
+│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │        56 │        53 │        50 │        42 │        37 │        32 │        32 │        47 │
+│ Throughput (# / s) (#)              │        60 │        54 │        49 │        45 │        41 │        39 │        39 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │        44 │        77 │        98 │       128 │       160 │       606 │       606 │        47 │
+│ Time (system CPU) (μs) *            │        32 │        53 │        85 │       112 │       135 │       188 │       188 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │        18 │        19 │        20 │        24 │        27 │        29 │        29 │        47 │
+│ Time (total CPU) (ms) *             │        17 │        18 │        20 │        22 │        23 │        25 │        25 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │        18 │        19 │        20 │        23 │        27 │        29 │        29 │        47 │
+│ Time (user CPU) (ms) *              │        17 │        18 │        20 │        22 │        23 │        25 │        25 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │        18 │        19 │        20 │        24 │        27 │        31 │        31 │        47 │
+│ Time (wall clock) (ms) *            │        17 │        18 │        20 │        22 │        23 │        25 │        25 │        50 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 OtherPackageToCompare.SwiftTimeZoneLookup.lookup.per_call
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         2 │         2 │         2 │         2 │         2 │         2 │         2 │      3216 │
+│ (Alloc + Retain) - Release Δ *      │         2 │         2 │         2 │         2 │         2 │         2 │         2 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │    753664 │      3216 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         2 │        19 │      3216 │
+│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         1 │         4 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (K) *                  │       241 │      1962 │      2574 │      3942 │      7754 │     18809 │     65947 │      3216 │
+│ Instructions (K) *                  │       293 │      2068 │      2689 │      4139 │      7807 │     15753 │     43512 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       165 │       169 │       169 │       169 │       169 │       170 │       170 │      3216 │
+│ Memory (resident peak) (M)          │       166 │       169 │       169 │       170 │       170 │       170 │       170 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │      3216 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │      3410 │      3852 │      4164 │      4231 │      4391 │      4391 │      3216 │
+│ Memory Δ (resident peak) (K)        │         0 │      2492 │      3017 │      3394 │      3459 │      3588 │      3588 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │         0 │         0 │         0 │         1 │         1 │         2 │         2 │      3216 │
+│ Object allocs *                     │         0 │         0 │         0 │         1 │         1 │         2 │         2 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases *                          │         7 │         7 │         7 │         8 │         8 │         9 │        10 │      3216 │
+│ Releases *                          │         7 │         7 │         7 │         8 │         8 │         9 │        10 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains *                           │         5 │         5 │         5 │         5 │         6 │         6 │         6 │      3216 │
+│ Retains *                           │         5 │         5 │         5 │         5 │         6 │         6 │         6 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         4 │         4 │      3216 │
+│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         4 │         4 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3216 │
+│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │      3216 │
+│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │      3216 │
+│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │     69969 │      6703 │      4859 │      3315 │      1474 │       594 │       192 │      3216 │
+│ Throughput (# / s) (#)              │     62340 │      7879 │      5835 │      3991 │      1866 │       962 │       354 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ns) *            │      1291 │      1500 │      1667 │      2000 │      7419 │     33151 │    337917 │      3216 │
+│ Time (system CPU) (ns) *            │      1334 │      1666 │      1917 │      2625 │      5751 │     17423 │     63584 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (μs) *             │        16 │       151 │       206 │       303 │       679 │      1654 │      4907 │      3216 │
+│ Time (total CPU) (μs) *             │        17 │       129 │       173 │       252 │       538 │      1041 │      2828 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (μs) *              │        14 │       148 │       203 │       301 │       676 │      1621 │      4796 │      3216 │
+│ Time (user CPU) (μs) *              │        16 │       126 │       170 │       249 │       534 │      1039 │      2765 │      4017 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (μs) *            │        14 │       149 │       206 │       302 │       679 │      1686 │      5200 │      3216 │
+│ Time (wall clock) (μs) *            │        16 │       127 │       172 │       251 │       536 │      1040 │      2827 │      4017 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 OtherPackageToCompare.SwiftTimeZoneLookup.lookup.random.10_thousand
@@ -324,11 +327,11 @@ OtherPackageToCompare.SwiftTimeZoneLookup.lookup.random.10_thousand
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
 │ (Alloc + Retain) - Release Δ (K) *  │        20 │        20 │        20 │        20 │        20 │        20 │        20 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) (K) *         │        82 │        82 │        82 │        82 │        82 │        82 │        82 │         1 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │      1029 │      1029 │      1029 │      1029 │      1029 │      1029 │      1029 │         1 │
+│ Context switches                    │       361 │       361 │       361 │       361 │       361 │       361 │       361 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Instructions (G) *                  │        37 │        37 │        37 │        37 │        37 │        37 │        37 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -342,19 +345,19 @@ OtherPackageToCompare.SwiftTimeZoneLookup.lookup.random.10_thousand
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       172 │       172 │       172 │       172 │       172 │       172 │       172 │         1 │
+│ Memory (resident peak) (M)          │       170 │       170 │       170 │       170 │       170 │       170 │       170 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │         1 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │       246 │       246 │       246 │       246 │       246 │       246 │       246 │         1 │
+│ Memory Δ (resident peak) (K)        │       426 │       426 │       426 │       426 │       426 │       426 │       426 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │      3197 │      3197 │      3197 │      3197 │      3197 │      3197 │      3197 │         1 │
+│ Object allocs *                     │      3271 │      3271 │      3271 │      3271 │      3271 │      3271 │      3271 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (K) *                      │        34 │        34 │        34 │        34 │        34 │        34 │        34 │         1 │
+│ Releases (K) *                      │        35 │        35 │        35 │        35 │        35 │        35 │        35 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Retains (K) *                       │        11 │        11 │        11 │        11 │        11 │        11 │        11 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │       497 │       497 │       497 │       497 │       497 │       497 │       497 │         1 │
+│ Syscalls (total) *                  │       382 │       382 │       382 │       382 │       382 │       382 │       382 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -362,68 +365,68 @@ OtherPackageToCompare.SwiftTimeZoneLookup.lookup.random.10_thousand
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ms) *            │        17 │        17 │        17 │        17 │        17 │        17 │        17 │         1 │
+│ Time (system CPU) (μs) *            │      3701 │      3701 │      3701 │      3701 │      3701 │      3701 │      3701 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │      3022 │      3022 │      3022 │      3022 │      3022 │      3022 │      3022 │         1 │
+│ Time (total CPU) (ms) *             │      2343 │      2343 │      2343 │      2343 │      2343 │      2343 │      2343 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │      3005 │      3005 │      3005 │      3005 │      3005 │      3005 │      3005 │         1 │
+│ Time (user CPU) (ms) *              │      2340 │      2340 │      2340 │      2340 │      2340 │      2340 │      2340 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │      3026 │      3026 │      3026 │      3026 │      3026 │      3026 │      3026 │         1 │
+│ Time (wall clock) (ms) *            │      2344 │      2344 │      2344 │      2344 │      2344 │      2344 │      2344 │         1 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 OtherPackageToCompare.SwiftTimeZoneLookup.simple.per_call
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         2 │         5 │      3211 │
+│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         1 │         5 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (K) *                  │       240 │      1872 │      2578 │      3967 │      7766 │     17138 │     60528 │      3211 │
+│ Instructions (K) *                  │       290 │      2074 │      2630 │      4139 │      7774 │     15688 │     61561 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       169 │       172 │       172 │       173 │       173 │       173 │       173 │      3211 │
+│ Memory (resident peak) (M)          │       165 │       168 │       169 │       169 │       170 │       170 │       170 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │      3211 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │      2771 │      2886 │      3983 │      4082 │      4129 │      4129 │      3211 │
+│ Memory Δ (resident peak) (K)        │         0 │      3082 │      3967 │      4346 │      4489 │      4489 │      4489 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │         0 │         0 │         0 │         1 │         1 │         1 │         2 │      3211 │
+│ Object allocs *                     │         0 │         0 │         0 │         1 │         1 │         1 │         2 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases *                          │         5 │         5 │         5 │         6 │         6 │         7 │         8 │      3211 │
+│ Releases *                          │         5 │         5 │         5 │         6 │         6 │         7 │         8 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains *                           │         5 │         5 │         5 │         5 │         6 │         6 │         6 │      3211 │
+│ Retains *                           │         5 │         5 │         5 │         5 │         6 │         6 │         6 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         4 │         4 │      3211 │
+│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         4 │         4 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      3211 │
+│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │      3211 │
+│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │      3211 │
+│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │     74074 │      6811 │      4859 │      3263 │      1469 │       676 │       216 │      3211 │
+│ Throughput (# / s) (#)              │     61854 │      7911 │      5951 │      4007 │      1924 │      1017 │       278 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ns) *            │      1208 │      1500 │      1667 │      2041 │      8959 │     26335 │     82083 │      3211 │
+│ Time (system CPU) (ns) *            │      1375 │      1583 │      1833 │      2751 │      5711 │     18511 │     50834 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (μs) *             │        15 │       148 │       208 │       308 │       682 │      1481 │      4643 │      3211 │
+│ Time (total CPU) (μs) *             │        18 │       128 │       169 │       251 │       522 │       985 │      3593 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (μs) *              │        13 │       146 │       205 │       304 │       674 │      1479 │      4600 │      3211 │
+│ Time (user CPU) (μs) *              │        16 │       126 │       167 │       248 │       517 │       971 │      3558 │      4088 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (μs) *            │        14 │       147 │       206 │       307 │       681 │      1479 │      4633 │      3211 │
+│ Time (wall clock) (μs) *            │        16 │       126 │       168 │       249 │       520 │       984 │      3592 │      4088 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 OtherPackageToCompare.SwiftTimeZoneLookup.simple.random.10_thousand
@@ -432,13 +435,13 @@ OtherPackageToCompare.SwiftTimeZoneLookup.simple.random.10_thousand
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
 │ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) (K) *         │        33 │        33 │        33 │        33 │        33 │        33 │        33 │         1 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │      1001 │      1001 │      1001 │      1001 │      1001 │      1001 │      1001 │         1 │
+│ Context switches                    │       520 │       520 │       520 │       520 │       520 │       520 │       520 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (G) *                  │        37 │        37 │        37 │        37 │        37 │        37 │        37 │         1 │
+│ Instructions (G) *                  │        38 │        38 │        38 │        38 │        38 │        38 │        38 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -450,19 +453,19 @@ OtherPackageToCompare.SwiftTimeZoneLookup.simple.random.10_thousand
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       172 │       172 │       172 │       172 │       172 │       172 │       172 │         1 │
+│ Memory (resident peak) (M)          │       170 │       170 │       170 │       170 │       170 │       170 │       170 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │         1 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │       279 │       279 │       279 │       279 │       279 │       279 │       279 │         1 │
+│ Memory Δ (resident peak) (K)        │       229 │       229 │       229 │       229 │       229 │       229 │       229 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │      2797 │      2797 │      2797 │      2797 │      2797 │      2797 │      2797 │         1 │
+│ Object allocs *                     │      2801 │      2801 │      2801 │      2801 │      2801 │      2801 │      2801 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Releases (K) *                      │        14 │        14 │        14 │        14 │        14 │        14 │        14 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Retains (K) *                       │        11 │        11 │        11 │        11 │        11 │        11 │        11 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │       507 │       507 │       507 │       507 │       507 │       507 │       507 │         1 │
+│ Syscalls (total) *                  │       392 │       392 │       392 │       392 │       392 │       392 │       392 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -470,13 +473,13 @@ OtherPackageToCompare.SwiftTimeZoneLookup.simple.random.10_thousand
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ms) *            │        16 │        16 │        16 │        16 │        16 │        16 │        16 │         1 │
+│ Time (system CPU) (μs) *            │      6161 │      6161 │      6161 │      6161 │      6161 │      6161 │      6161 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │      3044 │      3044 │      3044 │      3044 │      3044 │      3044 │      3044 │         1 │
+│ Time (total CPU) (ms) *             │      2382 │      2382 │      2382 │      2382 │      2382 │      2382 │      2382 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │      3028 │      3028 │      3028 │      3028 │      3028 │      3028 │      3028 │         1 │
+│ Time (user CPU) (ms) *              │      2376 │      2376 │      2376 │      2376 │      2376 │      2376 │      2376 │         1 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │      3047 │      3047 │      3047 │      3047 │      3047 │      3047 │      3047 │         1 │
+│ Time (wall clock) (ms) *            │      2382 │      2382 │      2382 │      2382 │      2382 │      2382 │      2382 │         1 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.DefaultFinder.getTimezone.per_call
@@ -489,9 +492,9 @@ TZF.DefaultFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         2 │     10000 │
+│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         1 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions *                      │      3330 │      4057 │      4327 │      4763 │      8295 │     12863 │     28853 │     10000 │
+│ Instructions *                      │       553 │      1865 │      1970 │      3917 │      5491 │     10727 │     23796 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -503,19 +506,19 @@ TZF.DefaultFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       203 │       204 │       204 │       204 │       204 │       204 │       204 │     10000 │
+│ Memory (resident peak) (M)          │       207 │       207 │       207 │       207 │       207 │       207 │       207 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │     10000 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │       312 │       312 │       328 │       344 │       344 │       344 │     10000 │
+│ Memory Δ (resident peak) (K)        │         0 │        66 │        66 │        82 │        82 │        98 │        98 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases *                          │         5 │         5 │         5 │         6 │        13 │        24 │        34 │     10000 │
+│ Releases *                          │         5 │         5 │         5 │         6 │        13 │        24 │        36 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains *                           │         5 │         5 │         5 │         6 │        13 │        24 │        34 │     10000 │
+│ Retains *                           │         5 │         5 │         5 │         6 │        13 │        24 │        36 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         2 │         4 │     10000 │
+│ Syscalls (total) *                  │         2 │         2 │         2 │         2 │         2 │         2 │         6 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -523,30 +526,85 @@ TZF.DefaultFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (K)              │      1200 │       889 │       800 │       649 │       400 │       155 │        22 │     10000 │
+│ Throughput (# / s) (K)              │      1200 │       960 │       889 │       706 │       511 │       170 │        65 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ns) *            │      1708 │      1958 │      2000 │      2125 │      2501 │      2917 │     30250 │     10000 │
+│ Time (system CPU) (ns) *            │      1875 │      2083 │      2125 │      2167 │      2417 │      3293 │      9041 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ns) *             │      2459 │      2835 │      3001 │      3543 │      4459 │      8503 │     38583 │     10000 │
+│ Time (total CPU) (ns) *             │      2541 │      2833 │      2959 │      3251 │      3833 │      7711 │     18708 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ns) *              │       583 │       834 │       959 │      1208 │      2209 │      6127 │     10584 │     10000 │
+│ Time (user CPU) (ns) *              │       459 │       750 │       833 │      1042 │      1417 │      5295 │     14125 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ns) *            │       833 │      1125 │      1250 │      1541 │      2501 │      6419 │     44792 │     10000 │
+│ Time (wall clock) (ns) *            │       833 │      1042 │      1125 │      1417 │      1959 │      5875 │     15458 │     10000 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.DefaultFinder.getTimezone.random.1_million
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
+│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Context switches                    │        22 │        22 │        23 │        25 │        31 │        31 │        31 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Instructions (M) *                  │      2701 │      2701 │      2701 │      2703 │      2736 │      2736 │      2736 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Memory (resident peak) (M)          │       208 │       208 │       209 │       209 │       209 │       209 │       209 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Memory Δ (resident peak) (K)        │         0 │         0 │       508 │       508 │       508 │       508 │       508 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Releases (K) *                      │      3312 │      3314 │      3316 │      3316 │      3317 │      3317 │      3317 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Retains (K) *                       │      3312 │      3314 │      3316 │      3316 │      3317 │      3317 │      3317 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Syscalls (total) *                  │        76 │        76 │        83 │        85 │        93 │        93 │        93 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Threads (peak)                      │        17 │        17 │        17 │        17 │        17 │        17 │        17 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Throughput (# / s) (#)              │         4 │         4 │         4 │         4 │         4 │         4 │         4 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Time (system CPU) (μs) *            │       300 │       300 │       452 │       657 │      1524 │      1524 │      1524 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Time (total CPU) (ms) *             │       256 │       256 │       256 │       260 │       275 │       275 │       275 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Time (user CPU) (ms) *              │       255 │       255 │       256 │       259 │       275 │       275 │       275 │         4 │
+├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
+│ Time (wall clock) (ms) *            │       256 │       256 │       256 │       260 │       275 │       275 │       275 │         4 │
+╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
+
+TZF.DefaultFinder.getTimezones.random.1_million
+╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
+│ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
+╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
+│ (Alloc + Retain) - Release Δ (K) *  │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │       150 │       150 │       150 │       165 │       165 │       165 │       165 │         2 │
+│ Context switches                    │       145 │       145 │       145 │       163 │       163 │       163 │       163 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (M) *                  │      3885 │      3886 │      3886 │      3902 │      3902 │      3902 │      3902 │         2 │
+│ Instructions (M) *                  │      5989 │      5989 │      5989 │      6007 │      6007 │      6007 │      6007 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -558,19 +616,19 @@ TZF.DefaultFinder.getTimezone.random.1_million
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       203 │       203 │       203 │       203 │       203 │       203 │       203 │         2 │
+│ Memory (resident peak) (M)          │       207 │       207 │       207 │       207 │       207 │       207 │       207 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │         2 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │         0 │         0 │       492 │       492 │       492 │       492 │         2 │
+│ Memory Δ (resident peak) (K)        │         0 │         0 │         0 │       524 │       524 │       524 │       524 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
+│ Object allocs (K) *                 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (K) *                      │      3311 │      3312 │      3312 │      3317 │      3317 │      3317 │      3317 │         2 │
+│ Releases (K) *                      │      5396 │      5397 │      5397 │      5397 │      5397 │      5397 │      5397 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains (K) *                       │      3311 │      3312 │      3312 │      3317 │      3317 │      3317 │      3317 │         2 │
+│ Retains (K) *                       │      1396 │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │       147 │       147 │       147 │       154 │       154 │       154 │       154 │         2 │
+│ Syscalls (total) *                  │       203 │       203 │       203 │       207 │       207 │       207 │       207 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -578,85 +636,30 @@ TZF.DefaultFinder.getTimezone.random.1_million
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         2 │
+│ Throughput (# / s) (#)              │         1 │         1 │         1 │         1 │         1 │         1 │         1 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │      2762 │      2763 │      2763 │      3061 │      3061 │      3061 │      3061 │         2 │
+│ Time (system CPU) (μs) *            │      3013 │      3015 │      3015 │      3303 │      3303 │      3303 │      3303 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │       543 │       543 │       543 │       551 │       551 │       551 │       551 │         2 │
+│ Time (total CPU) (ms) *             │       728 │       729 │       729 │       746 │       746 │       746 │       746 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │       540 │       540 │       540 │       548 │       548 │       548 │       548 │         2 │
+│ Time (user CPU) (ms) *              │       725 │       725 │       725 │       743 │       743 │       743 │       743 │         2 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │       543 │       543 │       543 │       551 │       551 │       551 │       551 │         2 │
-╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
-
-TZF.DefaultFinder.getTimezones.random.1_million
-╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
-│ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
-╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ (K) *  │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │       383 │       383 │       383 │       383 │       383 │       383 │       383 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (G) *                  │        12 │        12 │        12 │        12 │        12 │        12 │        12 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       203 │       203 │       203 │       203 │       203 │       203 │       203 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak)            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs (K) *                 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │      2000 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (M) *                      │        35 │        35 │        35 │        35 │        35 │        35 │        35 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains (M) *                       │        31 │        31 │        31 │        31 │        31 │        31 │        31 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │       297 │       297 │       297 │       297 │       297 │       297 │       297 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │        17 │        17 │        17 │        17 │        17 │        17 │        17 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │         1 │         1 │         1 │         1 │         1 │         1 │         1 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │      7294 │      7294 │      7294 │      7294 │      7294 │      7294 │      7294 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │      1319 │      1319 │      1319 │      1319 │      1319 │      1319 │      1319 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │      1312 │      1312 │      1312 │      1312 │      1312 │      1312 │      1312 │         1 │
-├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │      1320 │      1320 │      1320 │      1320 │      1320 │      1320 │      1320 │         1 │
+│ Time (wall clock) (ms) *            │       728 │       728 │       728 │       746 │       746 │       746 │       746 │         2 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.DefaultFinder.init
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ (K) *  │        13 │        13 │        13 │        13 │        13 │        13 │        13 │        50 │
+│ (Alloc + Retain) - Release Δ (K) *  │        25 │        25 │        25 │        25 │        25 │        25 │        25 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │        34 │        46 │        61 │        82 │       123 │       214 │       214 │        50 │
+│ Context switches                    │        22 │        33 │        42 │        63 │        84 │       114 │       114 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (M) *                  │       441 │       441 │       441 │       442 │       442 │       459 │       459 │        50 │
+│ Instructions (M) *                  │       458 │       458 │       458 │       458 │       459 │       473 │       473 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -668,35 +671,35 @@ TZF.DefaultFinder.init
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │        59 │        76 │        77 │        77 │        77 │        77 │        77 │        50 │
+│ Memory (resident peak) (M)          │        65 │        73 │        77 │        77 │        78 │        78 │        78 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │        50 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (M)        │         1 │        18 │        18 │        18 │        18 │        18 │        18 │        50 │
+│ Memory Δ (resident peak) (M)        │         7 │        15 │        19 │        19 │        19 │        19 │        19 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs (K) *                 │       103 │       103 │       103 │       103 │       103 │       103 │       103 │        50 │
+│ Object allocs (K) *                 │       116 │       116 │       116 │       116 │       116 │       116 │       116 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (K) *                      │       223 │       223 │       223 │       223 │       223 │       223 │       223 │        50 │
+│ Releases (K) *                      │       174 │       174 │       174 │       174 │       174 │       174 │       174 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains (K) *                       │       107 │       107 │       107 │       107 │       107 │       107 │       107 │        50 │
+│ Retains (K) *                       │        32 │        32 │        32 │        32 │        32 │        32 │        32 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │        92 │       107 │       117 │       134 │       142 │       164 │       164 │        50 │
+│ Syscalls (total) *                  │        87 │       111 │       122 │       136 │       148 │       154 │       154 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │        17 │        18 │        18 │        18 │        18 │        18 │        18 │        50 │
+│ Threads (peak)                      │        18 │        18 │        18 │        18 │        18 │        18 │        18 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         2 │        12 │        16 │        17 │        17 │        17 │        17 │        50 │
+│ Threads (running)                   │        14 │        14 │        17 │        17 │        17 │        17 │        17 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │        68 │        64 │        63 │        61 │        59 │        57 │        57 │        50 │
+│ Throughput (# / s) (#)              │        63 │        60 │        59 │        58 │        56 │        55 │        55 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │       957 │      1077 │      1227 │      1305 │      1545 │      1845 │      1845 │        50 │
+│ Time (system CPU) (μs) *            │       807 │      1037 │      1132 │      1276 │      1353 │      1662 │      1662 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │        42 │        46 │        47 │        49 │        50 │        51 │        51 │        50 │
+│ Time (total CPU) (ms) *             │        46 │        48 │        49 │        50 │        50 │        51 │        51 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │        41 │        45 │        46 │        47 │        48 │        49 │        49 │        50 │
+│ Time (user CPU) (ms) *              │        45 │        47 │        48 │        49 │        49 │        49 │        49 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │        15 │        16 │        16 │        16 │        17 │        18 │        18 │        50 │
+│ Time (wall clock) (ms) *            │        16 │        17 │        17 │        17 │        18 │        18 │        18 │        50 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.EmbeddedFinder.getTimezone.per_call
@@ -709,9 +712,9 @@ TZF.EmbeddedFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         2 │     10000 │
+│ Context switches                    │         0 │         0 │         0 │         0 │         0 │         0 │         1 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (K) *                  │         4 │         4 │         5 │         5 │        37 │       110 │       257 │     10000 │
+│ Instructions *                      │      2059 │      2681 │      2935 │      3401 │      8575 │     17919 │     32139 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -723,11 +726,11 @@ TZF.EmbeddedFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       169 │       169 │       169 │       169 │       169 │       169 │       169 │     10000 │
+│ Memory (resident peak) (M)          │       169 │       169 │       170 │       170 │       170 │       170 │       170 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │     10000 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │       312 │       344 │       344 │       344 │       377 │       377 │     10000 │
+│ Memory Δ (resident peak) (K)        │         0 │         0 │       361 │       361 │       377 │       377 │       377 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -741,87 +744,87 @@ TZF.EmbeddedFinder.getTimezone.per_call
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │     10000 │
+│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (K)              │      1412 │      1000 │       923 │       667 │       233 │       112 │        16 │     10000 │
+│ Throughput (# / s) (K)              │      1412 │      1091 │      1000 │       800 │       649 │       445 │       104 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (ns) *            │      1166 │      1416 │      1458 │      1542 │      1709 │      2209 │     20042 │     10000 │
+│ Time (system CPU) (ns) *            │      1333 │      1458 │      1500 │      1542 │      1583 │      1959 │     10042 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ns) *             │      1916 │      2333 │      2459 │      3083 │      5711 │     10583 │     58126 │     10000 │
+│ Time (total CPU) (ns) *             │      2000 │      2291 │      2377 │      2625 │      2959 │      3709 │     11000 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ns) *              │       583 │       875 │       959 │      1333 │      4167 │      8631 │     38084 │     10000 │
+│ Time (user CPU) (ns) *              │       541 │       791 │       875 │      1125 │      1417 │      2125 │      6333 │     10000 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ns) *            │       708 │      1000 │      1084 │      1500 │      4295 │      8919 │     62875 │     10000 │
+│ Time (wall clock) (ns) *            │       708 │       917 │      1000 │      1250 │      1542 │      2251 │      9583 │     10000 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.EmbeddedFinder.getTimezone.random.1_million
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ (Alloc + Retain) - Release Δ *      │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │       581 │       581 │       581 │       581 │       581 │       581 │       581 │         1 │
+│ Context switches                    │        30 │        30 │        54 │        70 │        70 │        70 │        70 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (G) *                  │        12 │        12 │        12 │        12 │        12 │        12 │        12 │         1 │
+│ Instructions (M) *                  │      4120 │      4121 │      4127 │      4132 │      4132 │      4132 │      4132 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Malloc (small) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Malloc (total) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Malloc / free Δ *                   │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │       169 │       169 │       169 │       169 │       169 │       169 │       169 │         1 │
+│ Memory (resident peak) (M)          │       169 │       169 │       170 │       170 │       170 │       170 │       170 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │         1 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak)            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Memory Δ (resident peak) (K)        │         0 │         0 │       541 │       541 │       541 │       541 │       541 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Object allocs *                     │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases (K) *                      │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │         1 │
+│ Releases (K) *                      │      1396 │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains (K) *                       │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │         1 │
+│ Retains (K) *                       │      1396 │      1397 │      1397 │      1397 │      1397 │      1397 │      1397 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (total) *                  │       264 │       264 │       264 │       264 │       264 │       264 │       264 │         1 │
+│ Syscalls (total) *                  │        90 │        90 │       105 │       108 │       108 │       108 │       108 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         1 │
+│ Syscalls (write) *                  │         0 │         0 │         0 │         0 │         0 │         0 │         0 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │         1 │
+│ Threads (peak)                      │         4 │         4 │         4 │         4 │         4 │         4 │         4 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         1 │
+│ Threads (running)                   │         2 │         2 │         2 │         2 │         2 │         2 │         2 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │         1 │         1 │         1 │         1 │         1 │         1 │         1 │         1 │
+│ Throughput (# / s) (#)              │         3 │         3 │         3 │         3 │         3 │         3 │         3 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │      5542 │      5542 │      5542 │      5542 │      5542 │      5542 │      5542 │         1 │
+│ Time (system CPU) (μs) *            │       331 │       332 │       883 │      1159 │      1159 │      1159 │      1159 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (ms) *             │      1043 │      1043 │      1043 │      1043 │      1043 │      1043 │      1043 │         1 │
+│ Time (total CPU) (ms) *             │       353 │       353 │       386 │       392 │       392 │       392 │       392 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (ms) *              │      1037 │      1037 │      1037 │      1037 │      1037 │      1037 │      1037 │         1 │
+│ Time (user CPU) (ms) *              │       353 │       353 │       385 │       391 │       391 │       391 │       391 │         3 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (ms) *            │      1186 │      1186 │      1186 │      1186 │      1186 │      1186 │      1186 │         1 │
+│ Time (wall clock) (ms) *            │       353 │       353 │       386 │       392 │       392 │       392 │       392 │         3 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
 TZF.EmbeddedFinder.init
 ╒═════════════════════════════════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╤═══════════╕
 │ Metric                              │        p0 │       p25 │       p50 │       p75 │       p90 │       p99 │      p100 │   Samples │
 ╞═════════════════════════════════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╪═══════════╡
-│ (Alloc + Retain) - Release Δ *      │         6 │         6 │         6 │         6 │         6 │         6 │         6 │        50 │
+│ (Alloc + Retain) - Release Δ *      │        18 │        18 │        18 │        18 │        18 │        18 │        18 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (read physical) *             │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Bytes (write physical) *            │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Context switches                    │         0 │         0 │         0 │         1 │         1 │         2 │         2 │        50 │
+│ Context switches                    │         0 │         0 │         0 │         1 │         2 │        22 │        22 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Instructions (M) *                  │        22 │        23 │        23 │        23 │        23 │        24 │        24 │        50 │
+│ Instructions (M) *                  │        28 │        28 │        28 │        28 │        28 │        29 │        29 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Malloc (large) *                    │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -833,17 +836,17 @@ TZF.EmbeddedFinder.init
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Memory (allocated resident)         │         0 │         0 │         0 │         0 │         0 │         0 │         0 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (resident peak) (M)          │        24 │        24 │        24 │        24 │        24 │        24 │        24 │        50 │
+│ Memory (resident peak) (M)          │        24 │        25 │        25 │        25 │        25 │        25 │        25 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory (virtual peak) (G)           │       446 │       446 │       446 │       446 │       446 │       446 │       446 │        50 │
+│ Memory (virtual peak) (G)           │       501 │       501 │       501 │       501 │       501 │       501 │       501 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Memory Δ (resident peak) (K)        │         0 │       393 │       426 │       443 │       443 │       475 │       475 │        50 │
+│ Memory Δ (resident peak) (K)        │         0 │       738 │       836 │       967 │      1032 │      1032 │      1032 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Object allocs *                     │       364 │       364 │       364 │       364 │       364 │       364 │       364 │        50 │
+│ Object allocs *                     │      1371 │      1371 │      1371 │      1371 │      1371 │      1371 │      1371 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Releases *                          │       378 │       378 │       378 │       378 │       378 │       378 │       378 │        50 │
+│ Releases *                          │      1399 │      1399 │      1399 │      1399 │      1399 │      1399 │      1399 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Retains *                           │         8 │         8 │         8 │         8 │         8 │         8 │         8 │        50 │
+│ Retains *                           │        10 │        10 │        10 │        10 │        10 │        10 │        10 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Syscalls (total) *                  │         6 │         6 │         6 │         6 │         8 │         8 │         8 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
@@ -853,14 +856,14 @@ TZF.EmbeddedFinder.init
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
 │ Threads (running)                   │         1 │         2 │         2 │         2 │         2 │         2 │         2 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Throughput (# / s) (#)              │       516 │       493 │       478 │       448 │       422 │       343 │       343 │        50 │
+│ Throughput (# / s) (#)              │       449 │       431 │       420 │       400 │       381 │       325 │       325 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (system CPU) (μs) *            │       158 │       202 │       232 │       336 │       431 │       684 │       684 │        50 │
+│ Time (system CPU) (μs) *            │       158 │       185 │       217 │       268 │       327 │       529 │       529 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (total CPU) (μs) *             │      1939 │      2032 │      2087 │      2230 │      2343 │      2913 │      2913 │        50 │
+│ Time (total CPU) (μs) *             │      2228 │      2322 │      2370 │      2492 │      2591 │      2826 │      2826 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (user CPU) (μs) *              │      1712 │      1811 │      1844 │      1889 │      2009 │      2229 │      2229 │        50 │
+│ Time (user CPU) (μs) *              │      2054 │      2128 │      2152 │      2216 │      2263 │      2371 │      2371 │        50 │
 ├─────────────────────────────────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┼───────────┤
-│ Time (wall clock) (μs) *            │      1938 │      2030 │      2085 │      2230 │      2341 │      2919 │      2919 │        50 │
+│ Time (wall clock) (μs) *            │      2227 │      2320 │      2367 │      2501 │      2626 │      3077 │      3077 │        50 │
 ╘═════════════════════════════════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╧═══════════╛
 
