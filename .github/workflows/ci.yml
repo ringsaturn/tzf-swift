@@ -21,13 +21,13 @@ jobs:
           - os: macos-15
             swift: "6.0"
             run-benchmarks: false
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             swift: "6.0"
             run-benchmarks: false
           - os: macos-15
             swift: "6.1"
             run-benchmarks: true
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             swift: "6.1"
             run-benchmarks: true
     runs-on: ${{ matrix.os }}
